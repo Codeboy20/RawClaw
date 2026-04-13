@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720">
+  <rect width="640" height="720" fill="#fffdf5"/>
+  <path d="M236 118h168l86 84-36 120-66-40v340H252V282l-66 40-36-120z" fill="#ffffff" stroke="#000" stroke-width="20" stroke-linejoin="round"/>
+  <rect x="200" y="184" width="240" height="154" fill="#c4b5fd" fill-opacity="0.5" stroke="#000" stroke-width="16" stroke-dasharray="18 10"/>
+  <path d="M320 118v504" stroke="#000" stroke-width="16"/>
+  <path d="M248 118c16 36 58 50 72 54" fill="none" stroke="#000" stroke-width="18" stroke-linecap="round"/>
+  <path d="M392 118c-16 36-58 50-72 54" fill="none" stroke="#000" stroke-width="18" stroke-linecap="round"/>
+  <text x="320" y="482" fill="#000" font-size="42" font-family="Arial Black, Arial" text-anchor="middle">SIGNAL</text>
+</svg>

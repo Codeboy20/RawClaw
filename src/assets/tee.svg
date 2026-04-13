@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720">
+  <rect width="640" height="720" fill="#fffdf5"/>
+  <path d="M238 142h164l92 62-46 114-54-32v336H246V286l-54 32-46-114 92-62z" fill="#ffffff" stroke="#000" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M278 142c12 32 72 42 84 42s72-10 84-42" fill="none" stroke="#000" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="320" cy="326" r="94" fill="#ff6b6b" stroke="#000" stroke-width="18"/>
+  <path d="M264 326h112" stroke="#000" stroke-width="22" stroke-linecap="round"/>
+  <path d="M286 280h68" stroke="#000" stroke-width="18" stroke-linecap="round"/>
+  <path d="M286 372h68" stroke="#000" stroke-width="18" stroke-linecap="round"/>
+  <text x="320" y="520" fill="#000" font-size="46" font-family="Arial Black, Arial" text-anchor="middle">PANIC</text>
+</svg>

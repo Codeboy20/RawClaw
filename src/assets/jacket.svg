@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720">
+  <rect width="640" height="720" fill="#fffdf5"/>
+  <path d="M232 118h176l76 84 32 246-82 38-34-126-18 262H258l-18-262-34 126-82-38 32-246 76-84z" fill="#f8f4e8" stroke="#000" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M320 118v504" stroke="#000" stroke-width="18"/>
+  <rect x="226" y="244" width="116" height="112" fill="#000" stroke="#000" stroke-width="20"/>
+  <rect x="298" y="244" width="116" height="112" fill="#c4b5fd" stroke="#000" stroke-width="20"/>
+  <rect x="256" y="402" width="88" height="76" fill="#fffdf5" stroke="#000" stroke-width="16"/>
+  <rect x="298" y="402" width="88" height="76" fill="#fffdf5" stroke="#000" stroke-width="16"/>
+  <path d="M252 118c20-40 116-40 136 0" fill="none" stroke="#000" stroke-width="18" stroke-linecap="round"/>
+  <text x="320" y="540" fill="#000" font-size="40" font-family="Arial Black, Arial" text-anchor="middle">RIOT</text>
+</svg>
